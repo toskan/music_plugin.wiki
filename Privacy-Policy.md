@@ -12,6 +12,6 @@ WFMU Radio to Last.fm connects to Last.fm servers to sync your authentication ke
 
 WFMU Radio to Last.fm reads content only on pages that are playing WFMU radio or contain WFMU playlists in order to send the currently playing music info or favorited songs info to the user’s last.fm account. 
 
-The project is currently hosted on github.com
+The project is currently hosted on [github.com](https://github.com/toskan/music_plugin)
 
 Have a wonderful day.
