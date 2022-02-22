@@ -1,4 +1,4 @@
-Privacy Policy
+`<h2>`Privacy Policy`</h2>`
 
 WFMU Radio to Last.fm collects no data beyond its core functionality to sync tracks to last.fm. The extension saves the user’s Last.fm API key and secret in the user’s browser after the user submits those. Neither that information, nor any other information collected is shared with anyone or saved anywhere outside of the user’s browser, locally, on their computer. 
 
